@@ -172,6 +172,10 @@ Please open an issue on the repo, over at [GitHub](https://github.com/runthings-
 
 ## Changelog
 
+### 1.3.2 - 30th November 2026
+
+- Update WordPress tested up to metadata to 7.2.
+
 ### 1.3.1 - 16th November 2026
 
 - Update WordPress tested up to metadata to 7.1.
